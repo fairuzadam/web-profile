@@ -1,0 +1,94 @@
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Profile</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+      min-height: 100vh;
+    }
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .avatar {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: #333;
+      margin-bottom: 24px;
+      border: 4px solid #6c63ff;
+      object-fit: cover;
+    }
+    h1 { font-size: 2.2rem; margin-bottom: 8px; }
+    .role {
+      color: #6c63ff;
+      font-size: 1.1rem;
+      margin-bottom: 16px;
+    }
+    .bio {
+      max-width: 500px;
+      color: #aaa;
+      line-height: 1.7;
+      margin-bottom: 32px;
+    }
+    .skills {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 32px;
+    }
+    .skill {
+      background: #1e1e1e;
+      border: 1px solid #6c63ff;
+      color: #6c63ff;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+    .links { display: flex; gap: 16px; }
+    .links a {
+      background: #000000;
+      color: #f0f0f0;
+      padding: 10px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: opacity 0.2s;
+    }
+    .links a:hover { opacity: 0.8; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <img class="avatar" src="my foto.jpg" alt="Foto Profil">
+    <h1>Fairuz Adam Akhdan</h1>
+    <p class="role">Web Developer & Teknik Sistem Komputer</p>
+    <p class="bio">
+      Halo! Saya Mahasiswa Teknik Sistem Komputer Universitas Pamulang, 
+  berpengalaman di bidang administrasi dan customer service dan terus belajar hal baru.
+    </p>
+    <div class="skills">
+      <span class="skill">Node.js</span>
+      <span class="skill">Linux</span>
+      <span class="skill">Cloudflare</span>
+      <span class="skill">Git</span>
+      <span class="skill">HTML/CSS</span>
+    </div>
+    <div class="links">
+      <a href="https://github.com/fairuzadam">GitHub</a>
+      <a href="mailto:fairuzadam34@gmail.com">Email</a>
+    </div>
+  </div>
+</body>
+</html
